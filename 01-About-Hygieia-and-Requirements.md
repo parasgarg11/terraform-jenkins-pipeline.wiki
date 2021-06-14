@@ -3,7 +3,7 @@ Hygieia is a configurable DevOps dashboard that provides a near real-time consol
 Everyone on a development team—or an executive team, for that matter, too-can look into status at their own leisure. As such, Hygieia helps increase workplace transparency while establishing feedback loops to help continuously improve development processes.
 ***
 
-## Prerequisites:
+## Requirements:
 
 **1. Java**
    > apt-get install openjdk-8-jdk
