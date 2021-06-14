@@ -1,4 +1,6 @@
 
+Download following git repository,
 
-> git clone https://github.com/hygieia/api.git 
-> git clone https://github.com/hygieia/Hygieia.git 
+1.     > git clone https://github.com/hygieia/api.git 
+
+2. > git clone https://github.com/hygieia/Hygieia.git 
