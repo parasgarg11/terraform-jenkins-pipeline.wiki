@@ -78,7 +78,7 @@ Everyone on a development team-or an executive team, for that matter, too can lo
                           ]
                    })
 
-    exit
+    > exit
    
    Here we have created a database name as "dashboarddb" , MongoDB username as "dashboarduser" and password is "dbpassword"
 
