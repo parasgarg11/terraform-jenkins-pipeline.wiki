@@ -9,37 +9,37 @@ Everyone on a development team-or an executive team, for that matter, too can lo
 
     apt-get install openjdk-8-jdk
 
-   Check the Java Version `java -version` (1.8.x version recommended only)
+   Check the Java Version `java -version` (1.8.0 version only)
 
 **2. Maven**
 
     apt install maven
 
-   Check Maven version `mvn -v` (3.5.x version or later)
+   Check Maven version `mvn -v` (3.5.4 version or later)
 
 **3. Node**
 
     apt install nodejs 
 
-   Check Node Version `node -v` (10.x version or later)
+   Check Node Version `node -v` (10.16.3 version or later)
 
 **4. NPM**
 
     apt install npm
 
-   Check NPM Version `npm -v` (6.9.x version or later)
+   Check NPM Version `npm -v` (6.9.0 version or later)
 
 **5. Bower**
 
     npm install bower -g
     
-   Check Bower version `bower -v` (2.2.0 or later)
+   Check Bower version `bower -v` (2.2.0 version or later)
 
 **6. Gulp**
 
     npm install gulp -g 
 
-   Check Gulp version `gulp -v` (1.8.8 or later)
+   Check Gulp version `gulp -v` (1.8.8 version or later)
 
 **7. MongoDB**
    
