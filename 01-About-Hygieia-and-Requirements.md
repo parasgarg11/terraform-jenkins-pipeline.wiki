@@ -6,59 +6,71 @@ Everyone on a development team-or an executive team, for that matter, too can lo
 ## Requirements:
 
 **1. Java**
-   > apt-get install openjdk-8-jdk
+
+    apt-get install openjdk-8-jdk
 
    Check the Java Version `java -version` (1.8.x version recommended)
 
 **2. Maven**
-   > apt install maven
+
+    apt install maven
 
    Check Maven version `mvn -v` (3.5.x version or later)
 
 **3. Node**
-   > apt install nodejs 
+
+    apt install nodejs 
 
    Check Node Version `node -v` (10.x version or later)
 
 **4. NPM**
-   > apt install npm
+
+    apt install npm
 
    Check NPM Version `npm -v` (6.9.x version or later)
 
 **5. Bower**
-   > npm install bower -g
+
+    npm install bower -g
     
    Check Bower version `bower -v` (2.2.0 or later)
 
 **6. Gulp**
-   > npm install gulp -g 
+
+    npm install gulp -g 
 
    Check Gulp version `gulp -v` (1.8.8 or later)
 
 **7. MongoDB**
    
    Install **wget** if you do not have in the server (apt-get install wget)
-   > wget -q -O - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
 
-   > echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list
+    wget -q -O - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
 
-   > sudo apt-get update
+    echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list
+
+
+    sudo apt-get update
  
    Install MongoDB now
-   > apt-get install -y mongodb-org
+
+    apt-get install -y mongodb-org
 
    Once installation is completed, start the service.
-   > systemctl start mongod
+
+    systemctl start mongod
 
    Verifying MongoDB Installation by login to MongoDB
-   > mongo
-   
-   > db.version()
+
+    mongo
+
+    db.version()
 
    Create database in mongodb and create an user to access the database    
-   > use dashboarddb
 
-   > db.createUser(
+    use dashboarddb
+
+    db.createUser(
                  { 
                    user: "dashboarduser", 
                    pwd: "dbpassword", 
