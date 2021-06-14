@@ -1,6 +1,6 @@
 # Hygieia 
 Hygieia is a configurable DevOps dashboard that provides a near real-time consolidated view of the entire delivery pipeline. The tool, which pulls data from other DevOps tools in a company’s development pipeline, offers two distinct views: one for engineers and one for executives. With Hygieia, DevOps teams get an up-to-date view into the real-time status of their projects. 
-Everyone on a development team—or an executive team, for that matter, too-can look into status at their own leisure. As such, Hygieia helps increase workplace transparency while establishing feedback loops to help continuously improve development processes.
+Everyone on a development team-or an executive team, for that matter, too can look into status at their own leisure. As such, Hygieia helps increase workplace transparency while establishing feedback loops to help continuously improve development processes.
 ***
 
 ## Requirements:
