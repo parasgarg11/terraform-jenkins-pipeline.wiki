@@ -63,13 +63,13 @@ Everyone on a development team-or an executive team, for that matter, too can lo
 
     mongo
 
-    > db.version()
+    db.version()
 
    Create database in mongodb and create an user to access the database    
 
-    > use dashboarddb
+    use dashboarddb
 
-    > db.createUser(
+    db.createUser(
                  { 
                    user: "dashboarduser", 
                    pwd: "dbpassword", 
@@ -78,7 +78,7 @@ Everyone on a development team-or an executive team, for that matter, too can lo
                           ]
                    })
 
-    > exit
+    exit
    
    Here we have created a database name as "dashboarddb" , MongoDB username as "dashboarduser" and password is "dbpassword"
 
