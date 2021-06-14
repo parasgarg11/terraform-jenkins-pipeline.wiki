@@ -83,3 +83,28 @@ Everyone on a development team-or an executive team, for that matter, too can lo
    Here we have created a database name as "dashboarddb" , MongoDB username as "dashboarduser" and password is "dbpassword"
 
 **NOTE**: _Perform all operations with sudo privileges_
+
+***
+
+## Setup Instructions for Hygieia API
+
+* Clone the Hygieia API git repository and learn about how to build and run the API layer
+
+      https://github.com/hygieia/api
+
+## Setup Instructions for Hygieia UI
+
+* Clone the Hygieia UI git repository and learn about how to build and run the UI layer
+
+      https://github.com/hygieia/UI
+
+Thats it, Hygieia installation has been completed successfully.
+
+## Setup instructions for Collectors
+
+Now, we learn how to work with Hygieia collectors and integrate with Hygieia API 
+
+* [Jenkins](https://github.com/hygieia/hygieia/blob/gh-pages/pages/hygieia/collectors/build/jenkins-codequality.md)
+* [Github](https://github.com/hygieia/hygieia-scm-github-collector)
+* [SonarQube](https://github.com/hygieia/hygieia-codequality-sonar-collector)
+* [Jira](https://github.com/hygieia/hygieia/blob/gh-pages/pages/hygieia/collectors/feature/jira.md)
