@@ -9,7 +9,7 @@ Everyone on a development team-or an executive team, for that matter, too can lo
 
     apt-get install openjdk-8-jdk
 
-   Check the Java Version `java -version` (1.8.x version recommended)
+   Check the Java Version `java -version` (1.8.x version recommended only)
 
 **2. Maven**
 
@@ -46,9 +46,8 @@ Everyone on a development team-or an executive team, for that matter, too can lo
    Install **wget** if you do not have in the server (apt-get install wget)
 
     wget -q -O - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
-
+    
     echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list
-
 
     sudo apt-get update
  
@@ -79,7 +78,7 @@ Everyone on a development team-or an executive team, for that matter, too can lo
                           ]
                    })
 
-   > exit
+    exit
    
    Here we have created a database name as "dashboarddb" , MongoDB username as "dashboarduser" and password is "dbpassword"
 
