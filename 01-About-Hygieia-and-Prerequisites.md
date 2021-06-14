@@ -4,35 +4,61 @@ Everyone on a development team—or an executive team, for that matter, too-can 
 
 Image
 
-### Prerequisites:
+***
 
-1. Java (version 8 recommended)
+## Prerequisites:
+
+**1. Java**
    > apt-get install openjdk-8-jdk
-2. Maven
+
+   Check the Java Version `java -version` (1.8.x version recommended)
+
+**2. Maven**
    > apt install maven
-3. Node
-   > apt install nodejs
-4. NPM
+
+   Check Maven version `mvn -v` (3.5.x version or later)
+
+**3. Node**
+   > apt install nodejs 
+
+   Check Node Version `node -v` (10.x version or later)
+
+**4. NPM**
    > apt install npm
-5. Bower
+
+   Check NPM Version `npm -v` (6.9.x version or later)
+
+**5. Bower**
    > npm install bower -g
-6. Gulp
+    
+   Check Bower version `bower -v` (2.2.0 or later)
+
+**6. Gulp**
    > npm install gulp -g 
-7. MongoDB
+
+   Check Gulp version `gulp -v` (1.8.8 or later)
+
+**7. MongoDB**
+   
+   Install **wget** if you do not have in the server (apt-get install wget)
    > wget -q -O - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
 
    > echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list
 
    > sudo apt-get update
-
+ 
+   Install MongoDB now
    > apt-get install -y mongodb-org
 
+   Once installation is completed, start the service.
    > systemctl start mongod
 
+   Verifying MongoDB Installation by login to MongoDB
    > mongo
    
    > db.version()
 
+   Create database in mongodb and create an user to access the database    
    > use dashboarddb
 
    > db.createUser(
@@ -45,12 +71,7 @@ Image
                    })
 
    > exit
+   
+   Here we have created a database name as "dashboarddb" , MongoDB username as "dashboarduser" and password is "dbpassword"
 
 **NOTE**: Perform all operations with sudo privileges 
-
-   > git clone https://github.com/hygieia/api.git 
-
-   > git clone https://github.com/hygieia/Hygieia.git 
-
-
-
