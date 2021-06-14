@@ -21,23 +21,36 @@ Image
 7. MongoDB
    > wget -q -O - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
 
-   > echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb- 
-     org-4.4.list
+   > `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`
 
-   > sudo apt-get update 
+   > sudo apt-get update
 
    > apt-get install -y mongodb-org
 
    > systemctl start mongod
 
-   > mongo 
+   > mongo
+   
+   > db.version()
 
-   > db.version() 
+   > use dashboarddb
 
-   > 
+   > `db.createUser(` 
+                 `{ `
+                   `user: "dashboarduser", `
+                   `pwd: "dbpassword", `
+                   `roles: [ `
+                      `{role: "readWrite", db: "dashboard"} `
+                           `] `
+                   `}) `
 
-   > 
-   > 
-NOTE: Perform all operations with sudo privileges
+   > exit
+
+**NOTE**: Perform all operations with sudo privileges 
+
+   > git clone https://github.com/hygieia/api.git 
+
+   > git clone https://github.com/hygieia/Hygieia.git 
+
 
 
