@@ -71,4 +71,4 @@ Everyone on a development team—or an executive team, for that matter, too-can 
    
    Here we have created a database name as "dashboarddb" , MongoDB username as "dashboarduser" and password is "dbpassword"
 
-**NOTE**: _Perform all operations with sudo privileges _
+**NOTE**: _Perform all operations with sudo privileges_
